@@ -1,0 +1,83 @@
+{
+  "schema": "pc-candidate-v1",
+  "problem_id": "PC-014775",
+  "title": "Nonresonant branching fraction for B^+ -> K^+ tau^+ tau^-",
+  "status": "partially_resolved",
+  "contribution_type": "experimental_gap_analysis_breit_wigner_interference_bounds_and_mc_archive_audit",
+  "arithmetic": "exact_python_fractions_simpson_quadrature_and_stdlib_statistics_zero_external_dependencies",
+  "theorem1_unfolding_and_gap": {
+    "br_sm_full": "1.68(12)e-7",
+    "br_sm_high_gt_14p18": "1.49(10)e-7",
+    "f_high_sm": "149/168 (0.886905)",
+    "f_low_sm": "19/168 (0.113095)",
+    "unfold_sm": "168/149 (1.127517)",
+    "ul_babar_2016_90cl": 0.00225,
+    "ul_belle2_2026_90cl": 0.00056,
+    "ul_neutral_2026_90cl": 0.00083,
+    "ul_isospin_2026_90cl": 0.00054,
+    "improvement_over_babar": 4.017857,
+    "gap_belle2_over_sm": 3333.333333,
+    "gap_isospin_over_sm": 3214.285714
+  },
+  "proposition2_and_theorem3_audit": {
+    "files": [
+      "results_0.json.gz",
+      "results_1.json.gz",
+      "results_2.json.gz",
+      "results_3.json.gz"
+    ],
+    "rows_verified": 32768,
+    "errors": 0,
+    "toy_f_high_gt_14p18": 0.839907,
+    "toy_unfold_factor": 1.190608,
+    "veto_scan": [
+      {
+        "task": 0,
+        "delta_gev": 0.02,
+        "i0_analytic": 2760.43963,
+        "mc_baseline_mean": 2760.493365,
+        "incoherent_excess_pct": 1.114,
+        "interference_amp_pct": 11.322
+      },
+      {
+        "task": 1,
+        "delta_gev": 0.05,
+        "i0_analytic": 2609.293436,
+        "mc_baseline_mean": 2609.341114,
+        "incoherent_excess_pct": 0.403,
+        "interference_amp_pct": 11.28
+      },
+      {
+        "task": 2,
+        "delta_gev": 0.08,
+        "i0_analytic": 2463.429784,
+        "mc_baseline_mean": 2463.431144,
+        "incoherent_excess_pct": 0.229,
+        "interference_amp_pct": 11.18
+      },
+      {
+        "task": 3,
+        "delta_gev": 0.11,
+        "i0_analytic": 2327.606152,
+        "mc_baseline_mean": 2327.649601,
+        "incoherent_excess_pct": 0.154,
+        "interference_amp_pct": 10.955
+      }
+    ],
+    "key_finding": "Widening the psi(2S) veto from 0.02 to 0.11 GeV suppresses the phase-averaged incoherent tail excess by 7.25x (+1.114% to +0.154%), while leaving the coherent phase-dependent interference amplitude nearly flat (11.322% to 10.955%)."
+  },
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 sh verify.sh",
+    "check_output_sha256": "5be336578eec464e746a037f5eadf76971b0514fad865967567aeee00d4ba61d",
+    "byte_identical_two_runs": true,
+    "tamper_tests_rejected": 12,
+    "tamper_tests_total": 12
+  },
+  "literature_references": [
+    "https://arxiv.org/abs/1605.09637",
+    "https://arxiv.org/abs/2603.24437",
+    "https://arxiv.org/abs/2607.25607",
+    "https://arxiv.org/abs/2609.37146",
+    "https://arxiv.org/abs/2610.17653"
+  ]
+}
