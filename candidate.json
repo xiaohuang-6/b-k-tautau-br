@@ -3,7 +3,7 @@
   "problem_id": "PC-014775",
   "title": "Nonresonant branching fraction for B^+ -> K^+ tau^+ tau^-",
   "status": "partially_resolved",
-  "contribution_type": "experimental_gap_analysis_breit_wigner_interference_bounds_and_mc_archive_audit",
+  "contribution_type": "hpqcd_sm_reconstruction_physical_psi2s_interference_bound_belle2_sensitivity_projection_and_archive_audit",
   "arithmetic": "exact_python_fractions_simpson_quadrature_and_stdlib_statistics_zero_external_dependencies",
   "theorem1_unfolding_and_gap": {
     "br_sm_full": "1.68(12)e-7",
@@ -19,65 +19,83 @@
     "gap_belle2_over_sm": 3333.333333,
     "gap_isospin_over_sm": 3214.285714
   },
-  "proposition2_and_theorem3_audit": {
-    "files": [
-      "results_0.json.gz",
-      "results_1.json.gz",
-      "results_2.json.gz",
-      "results_3.json.gz"
+  "hpqcd_sm_reconstruction": {
+    "f0_0": 0.3319,
+    "f0_qmax2": 0.8487,
+    "fp_qmax2": 2.8001,
+    "fT_qmax2": 2.7367,
+    "br_full_lo_1e7": 1.7414,
+    "br_high_lo_1e7": 1.5422,
+    "f_high_lo": 0.885613,
+    "f0_split_shift_pct": -242.32,
+    "fT_shift_pct": -6.97,
+    "table10_ratios": {
+      "14.18-16": 1.043,
+      "16-18": 1.039,
+      "18-22": 1.027,
+      "15-22": 1.033
+    }
+  },
+  "physical_psi2s_interference": {
+    "br_b_psi2sk_pdg2026": 0.000625,
+    "br_psi2s_tautau_besiii": 0.00324,
+    "gamma_psi2s_besiii_kev": 287,
+    "gamma_psi2s_pdg2026_kev": 293,
+    "br_cascade": 2.025e-06,
+    "br_cascade_over_sm": 12.05,
+    "kappa_gev2": 1.404,
+    "kappa_err_gev2": 0.0371,
+    "kappa_pdg_gamma_gev2": 1.4186,
+    "kappa_ee_crosscheck_gev2": 1.386,
+    "kappa_fac_gev2": 0.3128,
+    "eta_eff": 4.49,
+    "abs_delta_c9_at_14p18": 2.369,
+    "high_q2_incoherent_excess_pct": 0.87,
+    "high_q2_phase_range_pct": [-7.54, 9.28],
+    "symmetric_veto_scan": [
+      {"delta_gev": 0.02, "incoh_pct": 4.938, "amp_pct": 7.97, "range_pct": [-3.04, 12.91]},
+      {"delta_gev": 0.05, "incoh_pct": 1.770, "amp_pct": 7.82, "range_pct": [-6.05, 9.59]},
+      {"delta_gev": 0.08, "incoh_pct": 0.996, "amp_pct": 7.63, "range_pct": [-6.63, 8.62]},
+      {"delta_gev": 0.11, "incoh_pct": 0.661, "amp_pct": 7.36, "range_pct": [-6.70, 8.02]}
+    ]
+  },
+  "belle2_sensitivity_projection": {
+    "ses_belle": 8.741e-05,
+    "belle_exp_ul90_repro": 0.0006566,
+    "belle_obs_ul90_repro": 0.0004867,
+    "ses_belle2": 0.0002007,
+    "belle2_exp_ul90_repro": 0.001012,
+    "belle2_obs_ul90_repro": 0.001438,
+    "projections_base_eff_1p26e5": [
+      {"lum_ab": 5.0, "bkg": 47.9, "ul90": 0.0001668, "ratio_to_sm": 993},
+      {"lum_ab": 10.0, "bkg": 95.9, "ul90": 0.000118, "ratio_to_sm": 702},
+      {"lum_ab": 50.0, "bkg": 479.5, "ul90": 5.276e-05, "ratio_to_sm": 314}
     ],
+    "projections_2xeff": [
+      {"lum_ab": 5.0, "ul90": 8.342e-05, "ratio_to_sm": 497},
+      {"lum_ab": 10.0, "ul90": 5.899e-05, "ratio_to_sm": 351},
+      {"lum_ab": 50.0, "ul90": 2.638e-05, "ratio_to_sm": 157}
+    ],
+    "lum_for_sm_at_baseline_ab": 4930000.0
+  },
+  "archived_toy_mc_audit": {
     "rows_verified": 32768,
     "errors": 0,
-    "toy_f_high_gt_14p18": 0.839907,
-    "toy_unfold_factor": 1.190608,
-    "veto_scan": [
-      {
-        "task": 0,
-        "delta_gev": 0.02,
-        "i0_analytic": 2760.43963,
-        "mc_baseline_mean": 2760.493365,
-        "incoherent_excess_pct": 1.114,
-        "interference_amp_pct": 11.322
-      },
-      {
-        "task": 1,
-        "delta_gev": 0.05,
-        "i0_analytic": 2609.293436,
-        "mc_baseline_mean": 2609.341114,
-        "incoherent_excess_pct": 0.403,
-        "interference_amp_pct": 11.28
-      },
-      {
-        "task": 2,
-        "delta_gev": 0.08,
-        "i0_analytic": 2463.429784,
-        "mc_baseline_mean": 2463.431144,
-        "incoherent_excess_pct": 0.229,
-        "interference_amp_pct": 11.18
-      },
-      {
-        "task": 3,
-        "delta_gev": 0.11,
-        "i0_analytic": 2327.606152,
-        "mc_baseline_mean": 2327.649601,
-        "incoherent_excess_pct": 0.154,
-        "interference_amp_pct": 10.955
-      }
-    ],
-    "key_finding": "Widening the psi(2S) veto from 0.02 to 0.11 GeV suppresses the phase-averaged incoherent tail excess by 7.25x (+1.114% to +0.154%), while leaving the coherent phase-dependent interference amplitude nearly flat (11.322% to 10.955%)."
+    "note": "Immutable archive check only (r_max = 0.02 GeV, single-pole vector kernel). Real-decay claims use hpqcd_sm_reconstruction, physical_psi2s_interference, and belle2_sensitivity_projection."
   },
   "verification": {
     "command": "PYTHONDONTWRITEBYTECODE=1 sh verify.sh",
-    "check_output_sha256": "5be336578eec464e746a037f5eadf76971b0514fad865967567aeee00d4ba61d",
+    "check_output_sha256": "086830f84063d04d80dc3bab246a3c1d4a212d055edfd0cc4bf73145773c5c24",
     "byte_identical_two_runs": true,
-    "tamper_tests_rejected": 12,
-    "tamper_tests_total": 12
+    "tamper_tests_rejected": 15,
+    "tamper_tests_total": 15
   },
   "literature_references": [
     "https://arxiv.org/abs/1605.09637",
+    "https://arxiv.org/abs/2207.12468",
+    "https://arxiv.org/abs/2207.13371",
+    "https://arxiv.org/abs/2502.19850",
     "https://arxiv.org/abs/2603.24437",
-    "https://arxiv.org/abs/2607.25607",
-    "https://arxiv.org/abs/2609.37146",
-    "https://arxiv.org/abs/2610.17653"
+    "https://arxiv.org/abs/2607.25607"
   ]
 }

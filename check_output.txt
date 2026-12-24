@@ -7,5 +7,17 @@ CHECK results_2: PASS (delta=0.08 GeV, rows=8192, I0=2463.4298, mc_base=2463.431
 CHECK results_3: PASS (delta=0.11 GeV, rows=8192, I0=2327.6062, mc_base=2327.6496, rel_err=1.87e-05, E_ratio_ana=1.001536, E_ratio_mc=1.001599, amp=10.96%, range_mc=[0.89524,1.11347], max_ratio_err=8.79e-11)
 CHECK toy_unfold: PASS (toy_f_high=0.839907, toy_unfold=1.190608, sm_f_high=0.886905, delta_f=+0.046998)
 CHECK veto_scaling: PASS (excess_pct=[1.114, 0.403, 0.229, 0.154], amp_pct=[11.322, 11.28, 11.18, 10.955])
-CHECK tamper_tests: PASS (12/12 fail-closed rejected)
-ALL CHECKS PASSED: PC-014775 (32768 MC rows, 6/6 artifacts, 12/12 tamper tests)
+CHECK hpqcd_sm: PASS (f0_0=0.3319, f0_max=0.8487, fp_max=2.8001, fT_max=2.7367, BR_full=1.7414e-7, BR_high=1.5422e-7, f_high=0.885613, f0_split_d=-242.32%, fT_d=-6.97%)
+CHECK hpqcd_bins: PASS [14.18-16]=0.374/0.358(1.043) [16-18]=0.443/0.426(1.039) [18-22]=0.673/0.656(1.027) [15-22]=1.330/1.288(1.033)
+CHECK psi2s_phys: PASS (BR_casc=2.0250e-06=12.05xSM, kappa=1.4040+/-0.0371 GeV^2, kappa_PDG_G=1.4186, kappa_ee=1.3860, kappa_fac=0.3128, eta_eff=4.49, |dC9(14.18)|=2.369, q2>14.18_incoh=+0.87%, q2>14.18_range=[-7.54%,+9.28%])
+CHECK psi2s_phys_veto d=0.02: incoh=+4.938% amp=7.97% range=[-3.04%,+12.91%]
+CHECK psi2s_phys_veto d=0.05: incoh=+1.770% amp=7.82% range=[-6.05%,+9.59%]
+CHECK psi2s_phys_veto d=0.08: incoh=+0.996% amp=7.63% range=[-6.63%,+8.62%]
+CHECK psi2s_phys_veto d=0.11: incoh=+0.661% amp=7.36% range=[-6.70%,+8.02%]
+CHECK belle2_repro: PASS (SES_B=8.741e-05, B_exp=6.566e-04/7e-4, B_obs=4.867e-04/5e-4, SES_B2=2.007e-04, B2_exp=1.012e-03/9e-4, B2_obs=1.438e-03/1.4e-3)
+CHECK belle2_proj 5ab-1: bkg=47.9 UL90_base=1.668e-04 (993xSM) UL90_2xeff=8.342e-05 (497xSM)
+CHECK belle2_proj 10ab-1: bkg=95.9 UL90_base=1.180e-04 (702xSM) UL90_2xeff=5.899e-05 (351xSM)
+CHECK belle2_proj 50ab-1: bkg=479.5 UL90_base=5.276e-05 (314xSM) UL90_2xeff=2.638e-05 (157xSM)
+CHECK belle2_sm_lum: 4.93e+06 ab-1 (at baseline eps=1.26e-5, bkg scaling ~ L)
+CHECK tamper_tests: PASS (15/15 fail-closed rejected)
+ALL CHECKS PASSED: PC-014775 (32768 archived toy MC rows + HPQCD/PDG/BESIII/BelleII real-input checks, 6/6 artifacts, 15/15 tamper tests)
